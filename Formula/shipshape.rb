@@ -2,18 +2,18 @@
 class Shipshape < Formula
   desc "Core library for shipshape: contract normalizer, repo-fact detection, audit scoring, release engine, and the versioned p"
   homepage "https://github.com/jarimustonen/ossctl"
-  version "0.12.5"
+  version "0.12.6"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.5/shipshape-aarch64-apple-darwin.tar.xz"
-    sha256 "a4f113611d63f380ac0281c70afdba22d0f4e6b68f53873e4cefa9b1f33a0077"
+    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.6/shipshape-aarch64-apple-darwin.tar.xz"
+    sha256 "7319bcb00251bf660d65120251a48af80b83d165f4e9733120e85308a50b5758"
   end
   if OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.5/shipshape-aarch64-unknown-linux-musl.tar.xz"
-    sha256 "e5bdf93f3ecf658defd466fe58f2d42cf4d4dba873cc77040e5287cfb9648f31"
+    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.6/shipshape-aarch64-unknown-linux-musl.tar.xz"
+    sha256 "3e45dc3884a6076397a93c1e7a3d8d07a0e55a3cb2cfdf1ed56abcca802a69dc"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.5/shipshape-x86_64-unknown-linux-musl.tar.xz"
-    sha256 "ad5af59940fc31391ff94475c468f88b590c846b0d8904f51d5691997153a3f8"
+    url "https://github.com/jarimustonen/ossctl/releases/download/v0.12.6/shipshape-x86_64-unknown-linux-musl.tar.xz"
+    sha256 "fd10782453471695e9b2a43abf704f322090983472b326ad1c65f2d0873fc6be"
   end
   license "MIT"
 
